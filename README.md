@@ -1,4 +1,4 @@
 # Ally-demo
 This is my first Git Repository
 <br>
-Author - Ally Salumu
+Author - Ally Salumu (DIT College)
